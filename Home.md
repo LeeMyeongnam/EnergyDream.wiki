@@ -1,4 +1,5 @@
-![](C:\Users\audsk\Pictures\딱따구리\4.png)
+![당기요](C:\Users\Administrator\Desktop\1.png)
+![당기요](C:\Users\Administrator\Desktop\2.png)
 당기요(당신의 기부를 기다릴지도 몰라요)
 AR기반 퍼네이션 서비스. 대기전력 절약을 통한 참여형 에너지 기부문화를 정착
 
